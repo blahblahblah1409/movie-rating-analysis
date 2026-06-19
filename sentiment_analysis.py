@@ -21,4 +21,3 @@ def analyze_sentiment():
     return average_sentiment
 
 
-print(analyze_sentiment())

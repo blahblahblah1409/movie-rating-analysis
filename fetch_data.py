@@ -59,9 +59,3 @@ def extract_ratings(data):
 
 
 
-# temporary test
-movie = get_movie_data("Inception")
-
-ratings = extract_ratings(movie)
-
-print(ratings)

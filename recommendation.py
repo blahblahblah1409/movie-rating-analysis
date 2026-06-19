@@ -9,7 +9,3 @@ def recommend(score):
     else:
         return "SKIP"
 
-
-print(recommend(87))
-print(recommend(65))
-print(recommend(42))

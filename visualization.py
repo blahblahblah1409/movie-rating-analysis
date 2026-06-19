@@ -14,11 +14,3 @@ def plot_ratings(ratings):
 
     plt.show()
 
-
-sample_ratings = {
-    "IMDb": 88,
-    "Rotten Tomatoes": 87,
-    "Metacritic": 74
-}
-
-plot_ratings(sample_ratings)
